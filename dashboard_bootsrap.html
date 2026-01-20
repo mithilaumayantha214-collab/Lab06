@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap Sketchy Theme</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootswatch@5.3.8/dist/sketchy/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg bg-dark navbar-dark">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#">MySite</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav">
+            <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#">Products</a></li>
+            <li class="nav-item"><a class="nav-link" href="#">Orders</a></li>
+            <li class="nav-item"><a class="nav-link" href="#">About Us</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <div class="container-fluid mt-3">
+      <div class="row">
+        <div class="col-md-3 bg-dark text-white p-3">
+          <h5>Sidebar</h5>
+          <ul class="list-unstyled pt-4">
+            <li>
+              <a class="text-light text-decoration-none py-2 px-3 d-flex gap-2 align-items-center border-bottom" href="#">
+                <span class="material-symbols-outlined">dashboard</span> Dashboard
+              </a>
+            </li>
+            <li>
+              <a class="text-light text-decoration-none py-2 px-3 d-flex gap-2 align-items-center border-bottom" href="#">
+                <span class="material-symbols-outlined">category</span> Categories
+              </a>
+            </li>
+            <li>
+              <a class="text-light text-decoration-none py-2 px-3 d-flex gap-2 align-items-center border-bottom" href="#">
+                <span class="material-symbols-outlined">settings</span> Settings
+              </a>
+            </li>
+            <li>
+              <a class="text-light text-decoration-none py-2 px-3 d-flex gap-2 align-items-center border-bottom" href="#">
+                <span class="material-symbols-outlined">inventory</span> Products
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="col-md-9 p-3">
+          <h4>Featured Products</h4>
+
+          <div id="productCarousel" class="carousel slide mb-4" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+              <button type="button" data-bs-target="#productCarousel" data-bs-slide-to="0" class="active"></button>
+              <button type="button" data-bs-target="#productCarousel" data-bs-slide-to="1"></button>
+              <button type="button" data-bs-target="#productCarousel" data-bs-slide-to="2"></button>
+            </div>
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <img src="https://github.com/charith-ac/ict2204-com2303-practicals/blob/main/Resources/ABC_p1.webp?raw=true" 
+                     class="d-block w-100" 
+                     height="300px" 
+                     style="object-fit: cover;" 
+                     alt="Product 1">
+              </div>
+              <div class="carousel-item">
+                <img src="https://github.com/charith-ac/ict2204-com2303-practicals/blob/main/Resources/ABC_p2.webp?raw=true" 
+                     class="d-block w-100" 
+                     height="300px" 
+                     style="object-fit: cover;" 
+                     alt="Product 2">
+              </div>
+              <div class="carousel-item">
+                <img src="https://github.com/charith-ac/ict2204-com2303-practicals/blob/main/Resources/ABC_p3.webp?raw=true" 
+                     class="d-block w-100" 
+                     height="300px" 
+                     style="object-fit: cover;" 
+                     alt="Product 3">
+              </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#productCarousel" data-bs-slide="prev">
+              <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#productCarousel" data-bs-slide="next">
+              <span class="carousel-control-next-icon"></span>
+            </button>
+          </div>
+
+          <h4>Product Gallery</h4>
+          <div class="product-gallery d-flex justify-content-center flex-wrap gap-4 p-2">
+            <div class="card" style="width: 200px;">
+              <img src="https://github.com/charith-ac/ict2204-com2303-practicals/blob/main/Resources/ABC_p1.webp?raw=true" 
+                   class="card-img-top" 
+                   height="200px" 
+                   style="object-fit: cover;">
+              <div class="card-body">
+                <h5 class="card-title text-success">New</h5>
+                <p class="card-text">ABC Laptop Bag<br>Rs. 3,000.00</p>
+              </div>
+            </div>
+            <div class="card" style="width: 200px;">
+              <img src="https://github.com/charith-ac/ict2204-com2303-practicals/blob/main/Resources/ABC_p2.webp?raw=true" 
+                   class="card-img-top" 
+                   height="200px" 
+                   style="object-fit: cover;">
+              <div class="card-body">
+                <h5 class="card-title text-success">New</h5>
+                <p class="card-text">Wireless Mouse<br>Rs. 1,500.00</p>
+              </div>
+            </div>
+            <div class="card" style="width: 200px;">
+              <img src="https://github.com/charith-ac/ict2204-com2303-practicals/blob/main/Resources/ABC_p3.webp?raw=true" 
+                   class="card-img-top" 
+                   height="200px" 
+                   style="object-fit: cover;">
+              <div class="card-body">
+                <h5 class="card-title text-success">New</h5>
+                <p class="card-text">Keyboard<br>Rs. 2,500.00</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <footer class="bg-dark text-white text-center py-4 mt-4">
+      <div class="container">
+        <p class="mb-1">© 2026 MySite. All Rights Reserved.</p>
+        <p>
+          <a href="#" class="text-white text-decoration-none mx-2">Privacy Policy</a> |
+          <a href="#" class="text-white text-decoration-none mx-2">Terms of Service</a>
+        </p>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
